@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
+
+  <title>Restaurant Landing Page</title>
+
+  <style>
+        html {
+      scroll-behavior: smooth;
+    }
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+        body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #eee8a3, #f7d8b9, #dba9cf);
+      min-height: 100vh;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f7797d;
+      padding: 15px 30px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      list-style: none;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: black;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      white-space: nowrap;
+      word-spacing: 7px;
+    }
+
+    .menu-icon {
+      width: 28px;
+      margin-left: 20px;
+      cursor: pointer;
+    }
+
+    /* ===== Section 1 ===== */
+        .section-1 {
+      display: flex;
+      min-height: 100vh;
+      flex-wrap: wrap;
+      margin-bottom: 40px; 
+    }
+
+
+    .section-1 .text-content {
+      width: 50%;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .section-1 h1 {
+      font-family: sans-serif;
+      font-size: 48px;  
+      color: black;
+      margin-bottom: 45px;
+      line-height: 1.6;
+      letter-spacing: 5px;
+      font-weight: bold;
+    }
+
+    .section-1 p {
+      font-family: sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: black;
+      font-weight: lighter;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .section-1 button {
+      width: 220px;         /* increased width */
+      padding: 12px;        /* slightly larger padding */
+      background: #ff6666;
+      font-family: sans-serif;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 30px;     /*pushes it further down */
+    }
+
+
+    .section-1 .image-container {
+      width: 50%;
+      overflow: hidden;
+    }
+
+    .section-1 .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ===== Section 2 ===== */
+      .section-2 {
+      display: flex;
+      align-items: center;      /* keeps both halves vertically aligned */
+      justify-content: flex-start;  /*keeps them together instead of far apart */
+      padding: 20px 40px;
+      gap: 40px;                /* use this to control space between image grid and text box */
+      min-height: 100vh;
+    }
+
+
+    /* Left: image grid */
+    .image-grid {
+      width: 50%;
+      height: 85%;
+      display: flex;
+      gap: 10px;
+      padding: 20px;
+      margin-top: 100px;
+      margin-bottom: 100px;
+    }
+
+    .left-column {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .right-column {
+      flex: 1;
+      margin-left: 15px;
+    }
+
+    .image-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .left-column img {
+      height: 180px;
+    }
+
+    .right-column img {
+      height: 370px;
+    }
+
+    /* Right: text block */
+      .section-2-text {
+      width: 450px;
+      max-width: 450px;
+      background: #ff6f61;
+      padding: 40px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      font-family: sans-serif;
+    }
+
+
+
+    .section-2-text small {
+      font-size: 0.9rem;
+      margin-bottom: 25px;
+      font-family: sans-serif;
+    }
+
+    .section-2-text h2 {
+      font-size: 2.5rem;
+      margin-bottom: 35px;
+      font-family: sans-serif;
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .static-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      /* font-weight: bold; */
+      color: black;
+      font-family: sans-serif;
+      cursor: pointer;
+    }
+
+    .static-arrow img {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .section-1, .section-2 {
+        flex-direction: column;
+      }
+
+      .section-1 .text-content,
+      .section-1 .image-container,
+      .section-2 .image-grid,
+      .section-2-text {
+        width: 100%;
+      }
+
+      .image-grid {
+        flex-direction: column;
+      }
+
+      .left-column img, .right-column img {
+        height: 200px;
+      }
+    }
+
+        .white-gap {
+      height: 15px;       /* adjust space size */
+      background: white;  /* pure white space */
+    }
+
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Order</a></li>
+      <li><a href="#">Food</a></li>
+      <li><a href="#">Restaurant</a></li>
+      <li><a href="#">Testimonials</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li><img src="menu-bar.png" alt="Menu" class="menu-icon"></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Section 1 ===== -->
+  <section class="section-1" id="section1">
+    <div class="text-content">
+      <h1>LOREM IPSUM</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique.
+        Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut tristique.
+        Curabitur nec faucibus purus. Quisque congue sem nec justo mollis, in tincidunt erat pretium.
+      </p>
+      <a href="#section2"><button>Click Me</button></a>
+    </div>
+    <div class="image-container">
+      <img src="img1.jpg" alt="Burger and Fries">
+    </div>
+  </section>
+
+  <div class="white-gap"></div>
+
+
+  <!-- ===== Section 2 ===== -->
+  <section class="section-2" id="section2">
+    <!-- Left half: images -->
+    <div class="image-grid">
+      <div class="left-column">
+        <img src="img2.jpg" alt="Restaurant Sign">
+        <img src="img3.jpg" alt="Street">
+      </div>
+      <div class="right-column">
+        <img src="img4.jpg" alt="Food 1">
+      </div>
+    </div>
+
+    <!-- Right half: text -->
+    <div class="section-2-text">
+      <small>LOREM IPSUM</small>
+      <h2>LOREM IPSUM SET ADEMIR</h2>
+      <div class="static-arrow">
+        <a href="#section1" style="text-decoration:none; color:black; display:flex; align-items:center; gap:8px; font-family:sans-serif;">
+        <span>Click</span>
+        <img src="icons8-arrow-30.png" alt="Arrow">
+        </a>
+      </div>
+    </div>
+  </section>
+
+</body>
+<!-- </html> -->
